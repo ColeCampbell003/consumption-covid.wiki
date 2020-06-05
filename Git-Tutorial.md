@@ -48,4 +48,32 @@ Navigating through the terminal is often daunting, however, to use Git there's r
 ---
 
 ## Your turn!
-1. Once you've setup your Github account and are ready to experiment with Git go to your Github account and create a new repository.
+1. Once you've setup your Github account and are ready to experiment with Git, open Git Bash and navigate to a folder you don't mind deleting stuff from later.
+2. Clone the COVID project by running the following command (this step might get tricky and may require trouble shooting SSH keys, see this [link](https://help.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh) for help):
+```
+git clone git@github.com:ColeCampbell003/consumption-covid.git
+```
+3. Once you've cloned the repository, open up README.md in the text editor of your choice. Then in a new line write out something and save the file.
+4. Next, in Git Bash go into the repository, then create and checkout a new branch using the following lines:
+```
+git branch your-name-test
+git checkout your-name-test
+```
+or 
+```
+git checkout -b your-name-test
+```
+5. Now that you're on your own branch, add your changes to be staged:
+```
+git add README.md
+```
+6. Let's see what is ready to be pushed. Use `git status` to see what changes are added.
+7. Stage the changes by committing and writing a message about what you did:
+```
+git commit -m "Made changes to README.md"
+```
+8. Now we're ready to push. 
+```
+git push -u origin your-name-test
+```
+9. If the push is successful navigate to the [project repository](https://github.com/ColeCampbell003/consumption-covid) and click on the README.md to see your changes!
