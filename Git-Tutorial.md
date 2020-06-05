@@ -48,3 +48,4 @@ Navigating through the terminal is often daunting, however, to use Git there's r
 ---
 
 ## Your turn!
+1. Once you've setup your Github account and are ready to experiment with Git go to your Github account and create a new repository.
